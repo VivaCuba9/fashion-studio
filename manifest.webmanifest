@@ -1,0 +1,22 @@
+{
+ "name": "小小时装工作室",
+ "short_name": "时装工作室",
+ "lang": "zh-CN",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ECE8EF",
+ "theme_color": "#ECE8EF",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
